@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="number" placeholder="Enter the first number" id="firstValue">
+    <input type="number" placeholder="Enter the second number" id="secondValue">
+    <button onclick="addition()">ADD</button>
+    <button onclick="subtraction()">Subtract</button>
+    <button onclick="division()">Divide</button>
+    <div id="result">Ur answer</div>
+
+
+
+
+
+    <script>
+        function addition() {
+            const firstNumber = document.getElementById('firstValue').value
+            const secondNumber = document.getElementById('secondValue').value
+            const answer = Number(firstNumber)  + Number(secondNumber)
+            console.log(answer);
+            document.getElementById('result').innerHTML = answer
+        }
+
+        function subtraction() {
+            const firstNumber = document.getElementById('firstValue').value
+            const secondNumber = document.getElementById('secondValue').value
+            const answer = firstNumber - secondNumber
+            console.log(answer);
+            document.getElementById('result').innerHTML = answer
+        }
+
+        function division() {
+            const firstNumber = document.getElementById('firstValue').value
+            const secondNumber = document.getElementById('secondValue').value
+            const answer = firstNumber / secondNumber
+            console.log(answer);
+            document.getElementById('result').innerHTML = answer
+        }
+    </script>
+</body>
+</html>
